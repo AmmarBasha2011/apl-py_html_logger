@@ -1,0 +1,20 @@
+{
+  "name": "py_html_logger",
+  "package": "py-html-logger",
+  "version": "1.0.0",
+  "title": "مكتبة py_html_logger — مكتبة loghtml للغة APL للغة APL",
+  "description": "مكتبة loghtml للغة APL. كلمات عربية للغة APL تلف حزمة loghtml.",
+  "entry": "py_html_logger_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-html-logger"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_html_logger"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_html_logger"
+}
